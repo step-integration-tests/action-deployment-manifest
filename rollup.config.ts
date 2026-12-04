@@ -37,8 +37,7 @@ const config: RollupOptions = {
     typescript({
       tsconfig: './tsconfig.json',
       compilerOptions: {
-        noEmit: false,
-        emitDeclarationOnly: false
+        noEmit: false
       }
     }),
     nodeResolve({ preferBuiltins: true }),

@@ -1,17 +1,17 @@
 {
   "name": "action-deployment-manifest",
   "description": "git action that maintains a deployment manifest of the matrix of environments, deployables, versions, and statuses",
-  "version": "0.0.0",
-  "author": "dkhunt27",
+  "version": "3.0.0",
+  "author": "step-security",
   "type": "module",
   "private": false,
-  "homepage": "https://github.com/actions/dkhunt27/action-deployment-manifest#readme",
+  "homepage": "https://github.com/step-security/action-deployment-manifest#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/actions/dkhunt27/action-deployment-manifest.git"
+    "url": "git+https://github.com/step-security/action-deployment-manifest.git"
   },
   "bugs": {
-    "url": "https://github.com/actions/dkhunt27/action-deployment-manifest/issues"
+    "url": "https://github.com/step-security/action-deployment-manifest/issues"
   },
   "keywords": [
     "actions",
@@ -45,10 +45,10 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^3.0.1",
+    "axios": "^1.21.0",
     "@aws-sdk/client-dynamodb": "^3.1168.0",
     "@aws-sdk/lib-dynamodb": "^3.1168.0",
     "@aws-sdk/util-dynamodb": "^3.996.9",
-    "async": "^3.2.6",
     "lodash": "^4.18.1"
   },
   "devDependencies": {
@@ -58,7 +58,6 @@
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.1",
-    "@types/async": "^3.2.26",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4.17.27",
     "@types/node": "^24.19.2",
@@ -73,6 +72,6 @@
     "typescript": "^6.0.3"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "*"
+    "@rollup/rollup-linux-x64-gnu": "^4.69.1"
   }
 }

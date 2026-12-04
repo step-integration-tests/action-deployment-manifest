@@ -2,7 +2,7 @@ name: Deployment Manifest
 description:
   git action that maintains a deployment manifest of the matrix of environments, deployables,
   versions, and statuses
-author: dkhunt27
+author: 'step-security'
 
 branding:
   icon: command

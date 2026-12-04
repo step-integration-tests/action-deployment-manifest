@@ -44,18 +44,3 @@ jobs:
         id: npm-ci-test
         run: npm run ci-test
 
-  # test-action:
-  #   name: GitHub Actions Test
-  #   runs-on: ubuntu-latest
-
-  #   steps:
-  #     - name: Checkout
-  #       id: checkout
-  #       uses: actions/checkout@v7
-
-  #     - name: Test Local Action
-  #       id: test-action
-  #       uses: ./
-  #       with:
-  #         command: getDeployableList
-  #         version: 1.0.0
