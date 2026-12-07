@@ -30,6 +30,7 @@ jobs:
         uses: step-security/harden-runner@v2
         with:
           egress-policy: audit
+          secure-registry: true
 
       - name: Checkout
         id: checkout
